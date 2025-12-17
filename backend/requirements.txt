@@ -1,0 +1,10 @@
+# Database
+sqlalchemy==2.0.36
+
+# API Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic[email]==2.9.2
+
+# CORS and middleware
+python-multipart==0.0.12
